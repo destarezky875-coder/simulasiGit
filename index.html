@@ -159,7 +159,7 @@
 
     function updateDisplay() {
         stepDisplay.innerText = steps;
-        localStorage.setItem('langkahKaki', steps);
+        sessionStorage.setItem('langkahKaki', steps);
     }
 
     addBtn.addEventListener('click', () => {
